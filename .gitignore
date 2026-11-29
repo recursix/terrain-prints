@@ -1,0 +1,9 @@
+# raw data (download with scripts/download_data.py)
+dem/
+imagery/
+# build outputs
+out/
+viewer/*.stl
+viewer/index.html
+__pycache__/
+.DS_Store

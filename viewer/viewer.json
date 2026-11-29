@@ -1,0 +1,117 @@
+{
+ "title": "Lake Louise and the Wapta Icefield",
+ "subtitle": "54 x 54 km of the Rockies around Lake Louise, Banff and Yoho, 200 mm square, north is +Y. Native 30 m elevation data, five Bambu PLA colours matched to Sentinel-2 imagery. Drag Relief to try other exaggerations (the print file is 2x). Tap a colour for its filament.",
+ "out": "index.html",
+ "lights": [
+  1.2,
+  2.3,
+  0.6
+ ],
+ "parts": [
+  {
+   "name": "Snow and ice",
+   "stl": "top_snow.stl",
+   "color": "#FFFFFF",
+   "group": "Surface",
+   "note": "Wapta and Waputik icefields (top left), Mt Temple, Victoria and Lefroy above Lake Louise. Bright, low-saturation pixels in the imagery.",
+   "mat": "PLA Matte Ivory White (AMS)"
+  },
+  {
+   "name": "Rock",
+   "stl": "top_rock.stl",
+   "color": "#918669",
+   "group": "Surface",
+   "note": "Bare rock and scree above treeline and on steep faces. Also the colour of the walls and the base, like a cut through the ground.",
+   "mat": "PLA Wood Classic Birch (external spool, nozzle 2). Closest Bambu colour to the rock in the imagery (dE 2). Also the walls and base."
+  },
+  {
+   "name": "Subalpine",
+   "stl": "top_subalpine.stl",
+   "color": "#C2E189",
+   "group": "Surface",
+   "note": "Meadows and open slopes in the band between forest and rock (about 2,050 to 2,450 m), plus open valley-floor patches.",
+   "mat": "PLA Matte Apple Green (AMS)"
+  },
+  {
+   "name": "Forest",
+   "stl": "top_forest.stl",
+   "color": "#3F8E43",
+   "group": "Surface",
+   "note": "Dense forest in the Bow, Kicking Horse and Spray valleys and the lower slopes.",
+   "mat": "PLA Basic Mistletoe Green (AMS)"
+  },
+  {
+   "name": "Lakes",
+   "stl": "top_water.stl",
+   "color": "#00B1B7",
+   "group": "Surface",
+   "note": "Bow, Hector, Louise, Moraine, O'Hara, Emerald and the tarns. Flat surfaces in the DEM plus blue-green pixels in the imagery.",
+   "mat": "PLA Basic Turquoise (AMS)."
+  },
+  {
+   "name": "Base and walls",
+   "stl": "base.stl",
+   "color": "#918669",
+   "group": "Base",
+   "note": "Solid base, 3 mm under the lowest point (Kicking Horse River, about 1,020 m). Printed in the rock colour.",
+   "mat": "PLA Wood Classic Birch, same spool as the rock"
+  }
+ ],
+ "facts": [
+  [
+   "Region",
+   "54 x 54 km, centre 51.45 N, 116.27 W"
+  ],
+  [
+   "Model size",
+   "200 x 200 x 21.5 mm"
+  ],
+  [
+   "Horizontal scale",
+   "1:270,000 (1 mm = 270 m)"
+  ],
+  [
+   "Vertical exaggeration",
+   "2x"
+  ],
+  [
+   "Elevation range",
+   "1,019 to 3,522 m"
+  ],
+  [
+   "Print mesh",
+   "4.13 M triangles from a 0.0625 mm grid (20.5 M), bicubic spline between DEM points"
+  ],
+  [
+   "Surface accuracy",
+   "99% of points within 0.012 mm"
+  ],
+  [
+   "Colour share",
+   "forest 34%, rock 30%, subalpine 26%, snow 9%, lakes 0.6%"
+  ],
+  [
+   "Elevation data",
+   "Copernicus GLO-30 DEM (30 m)"
+  ],
+  [
+   "Imagery",
+   "Sentinel-2 cloudless 2020 by EOX"
+  ],
+  [
+   "Print estimate",
+   "26.8 h at 0.16 mm, X2D, 5 colours"
+  ],
+  [
+   "Filament",
+   "279 g PLA (202 g model + 77 g purge)"
+  ]
+ ],
+ "checks": [
+  "Print mesh watertight, one body, consistent winding",
+  "5-colour 3MF slices in Bambu Studio with no warnings",
+  "Colours are a 1.5 mm skin over a beige core (limits colour changes)",
+  "Colour islands under 1.5 mm2 merged into their neighbours",
+  "Viewer mesh is a lighter copy (0.33 M triangles, smooth shaded) of the print mesh"
+ ]
+}
